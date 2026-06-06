@@ -1,0 +1,27 @@
+# Virtual environment
+matterofai-bot/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets
+.env
+session.json
+
+# Local generated reels and queue items
+queue/
+*.mp4
+*.mp4.jpg
+*.wav
+*.png
+*.jpg
+temp_*.mp3
+lofi_bg_1.mp3
+
+# macOS files
+.DS_Store
